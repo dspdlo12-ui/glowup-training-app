@@ -1,0 +1,50 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #f7f7fb;
+  background: #090a12;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(circle at top left, #3b1f6f 0, transparent 34%), radial-gradient(circle at top right, #154d4a 0, transparent 30%), #090a12; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+
+.app { width: min(1180px, calc(100% - 32px)); margin: 0 auto; padding: 32px 0; }
+.card { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); border-radius: 28px; box-shadow: 0 24px 80px rgba(0,0,0,.28); backdrop-filter: blur(18px); }
+.hero { display: flex; justify-content: space-between; align-items: center; gap: 32px; padding: 36px; margin-bottom: 20px; }
+.eyebrow { color: #9debd7; text-transform: uppercase; letter-spacing: .14em; font-size: 12px; font-weight: 800; }
+h1 { font-size: clamp(42px, 8vw, 84px); line-height: .88; margin: 10px 0 18px; }
+h2 { margin: 0 0 18px; display: flex; align-items: center; gap: 10px; }
+h3 { margin: 10px 0 8px; }
+p { color: #cfd2e6; line-height: 1.6; }
+.heroText { max-width: 660px; font-size: 18px; }
+.heroActions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+button { border: 0; border-radius: 999px; padding: 12px 18px; background: #9debd7; color: #09120f; font-weight: 800; display: inline-flex; align-items: center; gap: 8px; }
+button.secondary { background: rgba(255,255,255,.1); color: #fff; border: 1px solid rgba(255,255,255,.16); }
+button.done { background: #b8ff6a; }
+.scoreBox { min-width: 170px; aspect-ratio: 1; display: grid; place-items: center; text-align: center; border-radius: 50%; background: linear-gradient(135deg, rgba(157,235,215,.35), rgba(184,255,106,.18)); }
+.scoreBox span { font-size: 46px; font-weight: 900; }
+.scoreBox p { margin: 0; }
+.moduleGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 16px; }
+.module { padding: 22px; }
+.module svg { color: #9debd7; }
+.layout { display: grid; grid-template-columns: 280px 1fr; gap: 16px; }
+.days { padding: 20px; }
+.days button { width: 100%; justify-content: space-between; margin: 7px 0; background: rgba(255,255,255,.08); color: #fff; border: 1px solid rgba(255,255,255,.1); }
+.days button.active { background: #fff; color: #0c1020; }
+.plan { padding: 28px; }
+.columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.checklist { background: rgba(0,0,0,.18); border-radius: 22px; padding: 18px; }
+.checklist label { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; color: #e9ebf7; line-height: 1.45; }
+.checklist input { margin-top: 4px; accent-color: #9debd7; }
+.friends { padding: 24px; margin-top: 16px; display: grid; gap: 16px; }
+.friends form { display: flex; gap: 10px; }
+input { flex: 1; border-radius: 999px; border: 1px solid rgba(255,255,255,.14); padding: 13px 16px; background: rgba(255,255,255,.08); color: #fff; outline: none; }
+.friendList { display: flex; gap: 10px; flex-wrap: wrap; }
+.friendList span { padding: 8px 12px; border-radius: 999px; background: rgba(157,235,215,.15); color: #dffff7; border: 1px solid rgba(157,235,215,.22); }
+
+@media (max-width: 900px) {
+  .hero, .layout { grid-template-columns: 1fr; display: grid; }
+  .moduleGrid, .columns { grid-template-columns: 1fr; }
+  .scoreBox { width: 160px; }
+}
